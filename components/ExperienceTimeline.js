@@ -50,7 +50,7 @@ export default function ExperienceTimeline({ experience }) {
               className="relative pb-10 last:pb-0 md:pb-12"
             >
               <span
-                className="absolute -left-[1.65rem] top-1.5 h-3.5 w-3.5 rounded-full border-[3px] border-gray-50 bg-primary-500 shadow-[0_0_0_4px_rgba(99,102,241,0.15)] dark:border-gray-900 dark:shadow-[0_0_0_4px_rgba(99,102,241,0.25)] md:-left-[2.05rem]"
+                className="absolute -left-[1.65rem] top-1.5 h-3.5 w-3.5 rounded-full border-[3px] border-gray-50 bg-primary-500 shadow-[0_0_0_4px_rgba(99,102,241,0.15)] dark:border-gray-900 dark:shadow-[0_0_0_4px_rgba(99,102,241,0.25)] md:-left-[2.5rem]"
                 aria-hidden
               />
               <div className="mb-2 flex flex-wrap items-center gap-2">

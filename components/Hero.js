@@ -149,7 +149,7 @@ export default function Hero({ name, title, tagline, intro, showCta = true }) {
               className="relative z-30 w-full"
             >
               <motion.div variants={item} className="mb-5 flex flex-wrap items-center gap-3">
-                <span className="inline-flex items-center gap-2 rounded-full border border-primary-500/30 bg-white/80 px-4 py-1.5 text-xs font-medium uppercase tracking-wider text-primary-600 backdrop-blur-sm dark:bg-gray-900/70 dark:text-primary-300">
+                <span className="inline-flex items-center gap-2 rounded-full border border-primary-500/30 mt-1 bg-white/80 px-4 py-1.5 text-xs font-medium uppercase tracking-wider text-primary-600 backdrop-blur-sm dark:bg-gray-900/70 dark:text-primary-300">
                   <motion.span
                     className="h-2 w-2 rounded-full bg-emerald-500"
                     animate={{ scale: [1, 1.3, 1], opacity: [1, 0.6, 1] }}

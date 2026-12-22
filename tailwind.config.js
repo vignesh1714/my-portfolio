@@ -59,5 +59,9 @@ module.exports = {
       },
     },
   },
-  plugins: [],
+  plugins: [
+    function ({ addVariant }) {
+      addVariant("monochrome", ".monochrome &");
+    },
+  ],
 };

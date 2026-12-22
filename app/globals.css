@@ -7,7 +7,21 @@
     @apply scroll-smooth;
   }
   body {
-    @apply font-sans bg-white dark:bg-surface-dark text-gray-900 dark:text-gray-100 antialiased;
+    @apply font-sans bg-white dark:bg-surface-dark monochrome:bg-neutral-50 text-gray-900 dark:text-gray-100 monochrome:text-neutral-900 antialiased;
+  }
+
+  html.monochrome .theme-surface {
+    filter: grayscale(100%);
+  }
+
+  html.monochrome .gradient-text,
+  html.monochrome .hero-animated-gradient,
+  html.monochrome .hero-animated-gradient-subtle {
+    background: none;
+    -webkit-background-clip: unset;
+    background-clip: unset;
+    color: inherit;
+    @apply text-neutral-900;
   }
 }
 
