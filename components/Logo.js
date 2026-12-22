@@ -1,17 +1,25 @@
 import Link from "next/link";
+import Image from "next/image";
 
-export default function Logo({ linkClassName = "" }) {
+const LOGO_SRC = "/vignesh-logo.png";
+const LOGO_WIDTH = 382;
+const LOGO_HEIGHT = 153;
+
+export default function Logo({ linkClassName = "", className = "" }) {
   return (
     <Link
       href="/"
-      className={`group inline-flex shrink-0 flex-col gap-0.5 leading-none hover:opacity-90 transition-opacity ${linkClassName}`}
+      className={`group inline-flex shrink-0 items-center hover:opacity-90 transition-opacity ${linkClassName}`}
+      aria-label="Vignesh Developer — Home"
     >
-      <span className="text-lg font-semibold tracking-tight text-gray-900 dark:text-white sm:text-xl">
-        Vignesh Developer
-      </span>
-      <span className="text-[10px] font-normal leading-snug text-gray-500 dark:text-gray-400 sm:text-[11px]">
-        Frontend developer | Shopify expert
-      </span>
+      <Image
+        src={LOGO_SRC}
+        alt="Vignesh Developer"
+        width={LOGO_WIDTH}
+        height={LOGO_HEIGHT}
+        priority
+        className={`h-10 w-auto sm:h-12 md:h-14 transition-[filter] duration-300 dark:invert ${className}`}
+      />
     </Link>
   );
 }

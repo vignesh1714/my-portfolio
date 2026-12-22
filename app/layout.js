@@ -32,7 +32,7 @@ export default function RootLayout({ children }) {
           `}
         </Script>
         <Providers>
-          <div className="min-h-screen flex flex-col">
+          <div className="min-h-screen flex flex-col theme-surface">
             <Navbar />
             <main className="flex-1">{children}</main>
             <Footer />
